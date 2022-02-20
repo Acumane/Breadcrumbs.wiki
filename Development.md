@@ -1,8 +1,5 @@
-# Breadcrumbs dev environment setup
-### ⚠️ <span style="color:khaki">This guide was made for development on Windows WSL2</span> ⚠️
+⚠️ <span style="color:khaki">This guide was made for development on Windows WSL2</span> ⚠️
 ##  Setting up emscripten for WebAssembly
-
-not /opt or usr/bin
 
 1. Navigate to ___ with `cd ~/.local/share`. Why here? *see* [Hierarchy Standard](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)
 2. Download the emscripten SDK (emsdk) with `git clone https://github.com/emscripten-core/emsdk.git`
