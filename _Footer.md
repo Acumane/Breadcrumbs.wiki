@@ -1,1 +1,1 @@
-Support @rcos
+Support [@rcos](https://github.com/rcos)
